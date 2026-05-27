@@ -1,0 +1,59 @@
+body{
+  width: 100%;
+  height: 100vh;
+  margin: 0;
+background-color:#331400;
+color: #BD843A;
+font-family: Cursive;
+ font-size: 20px;
+}
+h1, p {
+  margin: 1em auto;
+  text-align: center;
+}
+form {
+  width: 60vw;
+  max-width: 500px;
+  min-width: 300px;
+  margin: 0 auto;
+  padding-bottom: 2em;
+}
+
+label{
+  display: block;
+  margin: 0.5rem 0;
+}
+
+h2, h3 {
+  font-size: 25px;
+}
+
+fieldset{
+  background-color: #BD843A;
+  color:#331400;
+}
+
+input, textarea,  {
+  background-color: #ffffff;
+  border: 1px solid #331400;
+  color:#331400;
+
+}
+input,
+textarea
+{
+  margin: 10px 0 0 0;
+  min-height: 2em;
+}
+
+button[type="submit"] {
+  display: block;
+  width: 60%;
+  margin: 1em auto;
+  height: 2em;
+  font-size: 1.1rem;
+  background-color: #331400;
+  color:white;
+  border-color: #BD843A;
+  min-width: 300px;
+}
