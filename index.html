@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>SURVEY FORM</title>
+    <meta name="description" content="Roughly 155 characters">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="web.css">
+</head>
+<body>
+    <h1 id="title">SURVEY FORM</h1>
+        <p id="description">Coffee is good if we know them!, it will be a big help if we learn what type of coffee you like!</p>
+    <form id="survey-form">
+        <Fieldset>
+            <label  
+                id="name-label">
+                Name:
+            <input  
+                id="name"
+                name="name-label"
+                type="text" 
+                placeholder="Enter your name here" required/>
+            </label>
+            <label  
+            id="email-label">
+            Email:
+        <input  
+            id="email"
+            name="email-label"
+            type="email" 
+            placeholder="Enter your email here" required/>
+        </label>
+        <label  
+            id="number-label">
+            Age:
+        <input  
+            id="number"
+            name="number-label"
+            type="number"
+            min="10"
+            max="120" 
+            placeholder="10"/>
+        </label>
+        <label
+            for="Make">
+            How do you make your coffee?
+        <select id="dropdown"
+            name="dropdown">
+            <option value=" "> Select One </option>
+            <option value="1">Store bought</option>
+            <option value="2">I use instant coffee</option>
+            <option value="3">I brew one for my self with Coffee beans</option>
+            <option value="4">Other</option>
+        </select>
+        </label>
+        </Fieldset>
+    <Fieldset>
+        <h2> How many coffees can you drink a day? </h2>
+        <label 
+            for="1-cup">
+        <input  
+            id="1-cup"
+            name="drink-coffee"
+            class="inline"
+            type="radio"
+            value="1 cup" /> 1 Cup
+            </label>
+        <label
+            for="2-3">
+        <input
+            id="2-3"
+            name="drink-coffee"
+            class="inline"
+            type="radio" 
+            value="2-3 cups"/> 2-3 Cups
+            </label>
+        <label  
+            for="4-more">
+        <input
+            id="4-more"
+            name="drink-coffee"
+            class="inline"
+            type="radio" 
+            value="4 cups or more"/> 4 Cups or more 
+        </label>
+        </Fieldset>
+
+    <Fieldset>
+        <h3>Which Coffee drinks would you prefer to drink everyday? (Check all that apply) </h3>
+        <label>
+        <input 
+            id="coffee-drinks"
+            type="checkbox"
+            name="type"
+            value="Espresso">
+            Espresso </label>
+        <label>
+        <input 
+            id="coffee-drinks"
+            type="checkbox"
+            name="type"
+            value="Americano">
+            Americano </label>
+          <label>
+        <input 
+            id="coffee-drinks"
+            type="checkbox"
+            name="type"
+            value="Capuccino">
+            Capuccino </label>
+        <label>
+        <input 
+            id="coffee-drinks"
+            type="checkbox"
+            name="type"
+            value="Latte">
+            Latte </label>  
+              <label>
+        <input 
+            id="coffee-drinks"
+            type="checkbox"
+            name="type"
+            value="Macchiato">
+            Macchiato</label>
+      <label>
+        <input 
+            id="coffee-drinks"
+            type="checkbox"
+            name="type"
+            value="Flat White">
+            Flat White </label>
+          <label>
+        <input 
+            id="coffee-drinks"
+            type="checkbox"
+            name="type"
+            value="Cold Brew">
+            Cold Brew </label>
+              <label>
+        <input 
+            id="coffee-drinks"
+            type="checkbox"
+            name="type"
+            value="Iced Coffee">
+            Iced Coffee </label>
+          <label>
+        <input 
+            id="coffee-drinks"
+            type="checkbox"
+            name="type"
+            value="Affogato">
+            Affogato </label>            
+    </Fieldset>    
+    <Fieldset>
+        <label 
+            for="More">
+            Tell us more why you like coffee so much! </label>
+        <textarea rows="4"
+            cols="50" placeholder="Insert your enthusiasm here for Coffee!...."></textarea>
+        <button 
+            id="submit"
+            type="submit">
+            Submit
+        </button>      
+    </Fieldset>
+</form>
+</body>
+</html
